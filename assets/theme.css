@@ -63,8 +63,8 @@ h1,h2{font-weight:700;line-height:1.04;letter-spacing:-.015em;word-spacing:.07em
 
 /* custard tarts */
 .tarts{position:relative;padding:calc(var(--sp)*.85) 0 calc(var(--sp)*.35);overflow-x:clip}.tarts p{max-width:11.5em;font-size:clamp(40px,6vw,92px);font-weight:700;line-height:1.05;letter-spacing:-.015em;text-wrap:balance}.tarts cite{display:block;font-style:normal;font-weight:650;color:var(--clay);margin-top:18px;font-size:20px}
-.tray{display:flex;justify-content:center;align-items:flex-start;width:112%;margin:clamp(40px,4.4vw,70px) 0 0 -6%;padding-bottom:4vw;filter:drop-shadow(0 10px 10px rgb(16 32 58/.26))}.tray img{flex:0 0 11.1%;width:11.1%;min-width:0;margin:0 .15%}
-.tray img:nth-child(1){translate:0 18%;rotate:8deg}.tray img:nth-child(2){translate:0 34%;rotate:-20deg}.tray img:nth-child(3){translate:0 32%;rotate:40deg}.tray img:nth-child(4){translate:0 12%;rotate:-8deg}.tray img:nth-child(5){translate:0 -10%;rotate:16deg}.tray img:nth-child(6){translate:0 -20%;rotate:-34deg}.tray img:nth-child(7){translate:0 -12%;rotate:170deg}.tray img:nth-child(8){translate:0 8%;rotate:110deg}.tray img:nth-child(9){translate:0 26%;rotate:24deg}
+.tray{display:flex;justify-content:center;align-items:flex-start;width:114%;margin:clamp(40px,4.4vw,70px) 0 0 -7%;padding-bottom:4vw;filter:drop-shadow(0 10px 10px rgb(16 32 58/.26))}.tray img{flex:0 0 12.2%;width:12.2%;min-width:0;margin:0 .15%}
+.tray img:nth-child(1){translate:0 26%;rotate:8deg}.tray img:nth-child(2){translate:0 40%;rotate:-10deg}.tray img:nth-child(3){translate:0 36%;rotate:12deg}.tray img:nth-child(4){translate:0 16%;rotate:-6deg}.tray img:nth-child(5){translate:0 -4%;rotate:10deg}.tray img:nth-child(6){translate:0 -13%;rotate:-12deg}.tray img:nth-child(7){translate:0 -3%;rotate:8deg}.tray img:nth-child(8){translate:0 18%;rotate:-14deg}
 
 /* catering prices */
 .cater{position:relative;padding:calc(var(--sp)*.5) 0 calc(var(--sp) + var(--wv)*.6);z-index:1;margin-top:var(--wv)}.cater form{margin-top:clamp(40px,5vw,72px)}fieldset{min-width:0}.plates{border:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,64px)}
